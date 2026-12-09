@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.59](https://github.com/The-Arkose/the-arkose-map-web/compare/v1.2.58...v1.2.59) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @tanstack/react-router to v1.171.0 ([#1282](https://github.com/The-Arkose/the-arkose-map-web/issues/1282)) ([5038297](https://github.com/The-Arkose/the-arkose-map-web/commit/5038297d28d4a93545b6f3a97e686898b2cf1859))
+
 ## [1.2.58](https://github.com/The-Arkose/the-arkose-map-web/compare/v1.2.57...v1.2.58) (2026-11-09)
 
 
